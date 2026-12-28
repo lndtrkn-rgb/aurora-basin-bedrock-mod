@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "aurora_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "aurora_crystal_shard": {
+      "textures": "textures/items/crystal_shard"
+    },
+    "aurora_resonance_lens": {
+      "textures": "textures/items/resonance_lens"
+    },
+    "aurora_stabilizer": {
+      "textures": "textures/items/stabilizer"
+    }
+  }
+}
