@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "aurora.stabilizer"
+    },
+    "pattern": [
+      " I ",
+      "ICI",
+      " I "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:copper_ingot"
+      },
+      "C": {
+        "item": "aurora:crystal_shard"
+      }
+    },
+    "result": {
+      "item": "aurora:stabilizer",
+      "count": 1
+    }
+  }
+}
