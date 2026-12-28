@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Aurora Basin — Ресурсы",
+    "description": "Текстуры и локализация Aurora Basin.",
+    "uuid": "d3f4e5a6-3333-4c4d-ae5f-2a3b4c5d6e7f",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 80]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e4a5b6c7-4444-4d5e-bf60-3b4c5d6e7f80",
+      "version": [1, 0, 0]
+    }
+  ]
+}
