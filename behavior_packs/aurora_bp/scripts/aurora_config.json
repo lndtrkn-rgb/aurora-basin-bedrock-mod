@@ -1,0 +1,13 @@
+{
+  "prefix": "!aurora",
+  "maxEnergy": 100,
+  "crystalCost": 25,
+  "lensCooldownSeconds": 3,
+  "regenIntervalTicks": 100,
+  "regenNight": 4,
+  "regenRain": 3,
+  "regenDay": 1,
+  "visionRefreshTicks": 40,
+  "visionSeconds": 60,
+  "auraRadius": 8
+}
